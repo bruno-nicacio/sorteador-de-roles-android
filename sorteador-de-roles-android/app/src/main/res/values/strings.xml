@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sorteador de Rolês</string>
+    <string name="convite">Bateu o tédio? Escolha uma opção.</string>
+    <string name="qualquer">Qualquer um</string>
+    <string name="casa">Em casa</string>
+    <string name="rua">Na rua</string>
+    <string name="social">Social</string>
+</resources>
